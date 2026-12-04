@@ -1,10 +1,22 @@
 const PROJECTS_DATA = [
   {
+    "project_name": "Linkbud - Markdown to LinkedIn Tool",
+    "project_type": "Hackathon",
+    "img_link": "https://raw.githubusercontent.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/main/IMAGES/WEBP-IMAGES/Linkbud.webp",
+    "source_link": "https://github.com/ANURAG-DASHORE/linkbud",
+    "description": "<p><strong>Linkbud</strong> converts Markdown into LinkedIn-ready posts. Built with Google AI Studio and the Gemini API at MLH Hack Days Indore (hosted by Codecrax at Walkover) and listed on the event showcase.</p>",
+    "tags_list": [
+      "Google AI Studio",
+      "Gemini API",
+      "Markdown"
+    ]
+  },
+  {
     "project_name": "BIS Club Hackathon: Optimized Safety Helmet Design",
     "project_type": "Hackathon",
     "img_link": "https://raw.githubusercontent.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/main/IMAGES/WEBP-IMAGES/BIS-2.webp",
     "source_link": "https://www.linkedin.com/in/anurag-dashore",
-    "description": "<p>Conceptual two-wheeler helmet design developed for a BIS Club hackathon, focusing on structural integrity, rider safety, material durability, and ergonomic considerations.</p><p>Explored an IoT-assisted concept intended to improve rider safety and reduce unnecessary stopping time at traffic signals. Developed collaboratively as a two-member team with reference to IS 4151 helmet safety requirements.</p>",
+    "description": "<p>Conceptual two-wheeler helmet design developed for a BIS Club hackathon, focusing on structural integrity, rider safety, material durability, and ergonomic considerations.</p><p>Explored an IoT-assisted concept intended to improve rider safety and reduce unnecessary stopping time at traffic signals. Developed collaboratively as a two-member team with reference to IS 4151 helmet safety requirements, among 60–80 participating teams.</p>",
     "tags_list": [
       "Mechanical Design",
       "Product Development",
@@ -18,7 +30,7 @@ const PROJECTS_DATA = [
     "project_type": "Hackathon",
     "img_link": "https://raw.githubusercontent.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/main/IMAGES/WEBP-IMAGES/MechAI.webp",
     "source_link": "https://anurag-dashore.github.io/MechAI/",
-    "description": "<p><strong>MechAI</strong> is an offline industrial-engineering analysis platform that turns workstation time studies into a structured manufacturing report and combines classical industrial engineering with applied AI/ML.</p><p><strong>Core capabilities:</strong></p><ul><li>Flow Process Charts, line balancing, and plant-layout generation</li><li>ABC inventory classification, Kanban, production scheduling, DPR, and related manufacturing analysis</li><li>scikit-learn models for bottleneck, output, and stockout-risk prediction</li><li>Local SmolLM2-360M-Instruct assistant for explaining results without cloud inference</li><li>Interactive visualizations and one-click report generation</li></ul><p>Validated on a 17-workstation cooler assembly line, with the analysis identifying an opportunity for <strong>30.54% cycle-time reduction</strong> and <strong>24.33% efficiency improvement</strong> through line rebalancing.</p>",
+    "description": "<p><strong>MechAI</strong> is an offline industrial-engineering analysis platform that turns workstation time studies into a structured manufacturing report and combines classical industrial engineering with applied AI/ML.</p><p><strong>Core capabilities:</strong></p><ul><li>Flow Process Charts, line balancing, and plant-layout generation</li><li>ABC inventory classification, Kanban, production scheduling, DPR, and related manufacturing analysis</li><li>4 scikit-learn prediction models across 12 modules, covering bottleneck, output, and stockout-risk prediction</li><li>Local SmolLM2-360M-Instruct assistant for explaining results without cloud inference</li><li>Interactive visualizations and one-click report generation</li></ul><p>Validated on a 17-workstation cooler assembly line, with the analysis identifying an opportunity for <strong>30.54% cycle-time reduction</strong> and <strong>24.33% efficiency improvement</strong> through line rebalancing.</p>",
     "tags_list": [
       "Python",
       "Flask",
@@ -34,7 +46,7 @@ const PROJECTS_DATA = [
     "project_type": "Hackathon",
     "img_link": "https://raw.githubusercontent.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/main/IMAGES/WEBP-IMAGES/PrismPulse.webp",
     "source_link": "https://devpost.com/software/prismpulse",
-    "description": "<p><strong>PrismPulse</strong> is a 7-dimension codebase intelligence agent built for the GitLab Transcend Hackathon. It analyzes a repository and produces a 0–100 Health Score with prioritized recommendations for improving code quality.</p><p>It evaluates inactive code, security issues, dependencies, duplication, structure, and test gaps using GitLab Duo Agent Platform and GitLab Orbit tools such as repository search, repository tree, security findings, and vulnerability data.</p><p>The project uses a synthetic test repository with intentionally planted issues to demonstrate all seven analysis dimensions and was designed to make codebase cleanup systematic rather than purely manual.</p>",
+    "description": "<p><strong>PrismPulse</strong> is a 7-dimension codebase intelligence agent built for the GitLab Transcend Hackathon. It analyzes a repository and produces a 0–100 Health Score with prioritized recommendations for improving code quality.</p><p>It evaluates inactive code, security issues, dependencies, duplication, structure, and test gaps using GitLab Duo Agent Platform and GitLab Orbit tools such as repository search, repository tree, security findings, and vulnerability data.</p><p>The project uses a synthetic test repository with intentionally planted issues to demonstrate all seven analysis dimensions and was designed to make codebase cleanup systematic rather than purely manual.</p><p>Submitted to the GitLab AI-Agent CatLog (ID: 1011676).</p>",
     "tags_list": [
       "GitLab Duo Agent Platform",
       "GitLab Duo Chat",
@@ -80,7 +92,7 @@ const PROJECTS_DATA = [
     "project_type": "Open Source Contribution - OSC",
     "img_link": "https://raw.githubusercontent.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/main/IMAGES/WEBP-IMAGES/GitLab-2.webp",
     "source_link": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/248992",
-    "description": "<p><strong>First merged open-source contribution to GitLab.</strong> Fixed a flaky Jest test in GitLab's EE frontend by identifying a race condition in Apollo GraphQL mock resolution.</p><p>Refactored the affected spec to use GitLab's <code>createControlledMockApollo</code> pattern, keeping queries pending until explicitly resolved and making the loading-state assertion deterministic. The change was reviewed and approved by GitLab maintainers and merged as <strong>MR !248992</strong>.</p>",
+    "description": "<p><strong>First merged open-source contribution to GitLab.</strong> Fixed a flaky Jest test in GitLab's EE frontend by identifying a race condition in Apollo GraphQL mock resolution.</p><p>Refactored the affected spec to use GitLab's <code>createControlledMockApollo</code> pattern, keeping queries pending until explicitly resolved and making the loading-state assertion deterministic. The change was reviewed and approved by two GitLab maintainers and merged as <strong>MR !248992</strong>.</p>",
     "tags_list": [
       "GitLab",
       "Vue.js",

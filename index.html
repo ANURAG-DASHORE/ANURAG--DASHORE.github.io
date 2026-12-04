@@ -882,6 +882,19 @@
             color: black;
         }
 
+        .timeline-desc a {
+            color: inherit;
+            text-decoration: underline;
+        }
+
+        .timeline-desc ul {
+            margin: 8px 0 0 18px;
+        }
+
+        .timeline-desc li {
+            margin-bottom: 6px;
+        }
+
         /* ===== PROJECTS SECTION ===== */
         .filter-buttons {
             display: flex;
@@ -1759,7 +1772,7 @@
             <button class="tab-btn active" data-tab="about" onclick="switchTab('about')">ABOUT</button>
             <button class="tab-btn" data-tab="education" onclick="switchTab('education')">EDUCATION</button>
             <button class="tab-btn" data-tab="projects" onclick="switchTab('projects')">PROJECTS</button>
-            <button class="tab-btn" data-tab="gallery" onclick="switchTab('gallery')">GALLERY</button>
+            <button class="tab-btn" data-tab="experience" onclick="switchTab('experience')">EXPERIENCE</button>
             <button class="tab-btn" data-tab="links" onclick="switchTab('links')">LINKS</button>
         </div>
     </div>
@@ -1770,13 +1783,16 @@
             <div class="about-grid">
                 <div class="about-text">
                     <h3>Professional Bio</h3>
-                    <p>I am a Mechanical Engineering student from IET-DAVV, Indore, MP. I like to code and explore tech to enhance my experience & skillset, and make new things from my learning to expand my horizons.
+                    <p>I am a Mechanical Engineering student from IET-DAVV, Indore, MP, and a software developer and open-source contributor with a merged contribution to GitLab's Vue.js frontend. I build offline-first Flask and scikit-learn analytics tools, such as MechAI, and AI projects at hackathons, bringing together lean manufacturing and applied AI/software.
                     <br><br>
                     <strong>My Key Projects &amp; Experience:</strong><br>
                     <ul>
-                    <li><strong>Final Year Project:</strong> Worked with my team on the <em>Improvement of Assembly Line Efficiency &amp; Material Handling</em> under the guidance of Dr. Devendra Singh Verma at IET-DAVV.</li>
+                    <li><strong>Open Source:</strong> Merged Merge Request #248992 in GitLab's EE frontend (Vue.js), fixing a flaky Jest test caused by a race condition in Apollo GraphQL mock resolution. Reviewed and approved by two GitLab maintainers.</li>
+                    <li><strong>MechAI (InnoVent-27):</strong> Flask-based industrial AI platform with an offline-first architecture, analyzing real assembly-line data across 17 workstations with 4 scikit-learn prediction models across 12 modules.</li>
+                    <li><strong>Final Year Project:</strong> Improvement of Assembly Line Efficiency &amp; Material Handling under the guidance of Dr. Devendra Singh Verma at IET-DAVV.</li>
+                    <li><strong>Hackathons:</strong> PrismPulse (GitLab Transcend), Linkbud (MLH Hack Days Indore), and an optimized safety helmet design for the BIS Club hackathon.</li>
+                    <li><strong>MyGov Campus Ambassador:</strong> Promoting citizen engagement campaigns and national youth contests across campus (Oct 2026 – Present).</li>
                     <li><strong>AI Workshop:</strong> Attended a specialized Artificial Intelligence workshop organized by Fluxus, IIT Indore, to bridge the gap between core engineering and smart software.</li>
-                    <li><strong>Hackathon:</strong> Participated in a safety-focused helmet design hackathon under the BIS (Bureau of Indian Standards) Club of IET-DAVV.</li>
                 </ul>
                     <br><br>
                     I appreciate you following along on my journey. If you are looking for a team member or have a role to recommend, I am ready to participate. Feel free to reach me!
@@ -1786,20 +1802,30 @@
                     
                     <div class="skills-container">
                         <span class="skill-badge">Python</span>
-                        <span class="skill-badge">AI | ML</span>
-                        <span class="skill-badge">MYSQL | SQL</span>
                         <span class="skill-badge">C | C++</span>
+                        <span class="skill-badge">SQL</span>
                         <span class="skill-badge">Pandas</span>
-                        <span class="skill-badge">Matplotlib</span>
-                        <span class="skill-badge">Information Practices | IP</span>
-                        <span class="skill-badge">Object Oriented Programming | OOPs</span>
-                        <span class="skill-badge">Project Management</span>
-                        <span class="skill-badge">GitHub</span>
+                        <span class="skill-badge">Plotly</span>
+                        <span class="skill-badge">Power BI</span>
+                        <span class="skill-badge">scikit-learn</span>
+                        <span class="skill-badge">OpenCV</span>
+                        <span class="skill-badge">LLM Agents</span>
+                        <span class="skill-badge">MCP</span>
+                        <span class="skill-badge">Groq API</span>
+                        <span class="skill-badge">Gemini API</span>
+                        <span class="skill-badge">Git</span>
+                        <span class="skill-badge">Linux</span>
+                        <span class="skill-badge">Lean Manufacturing</span>
+                        <span class="skill-badge">Kanban | JIT</span>
+                        <span class="skill-badge">Time &amp; Motion Study</span>
+                        <span class="skill-badge">Line Balancing</span>
+                        <span class="skill-badge">Report Writing</span>
+                        <span class="skill-badge">Team Coordination</span>
                     </div>
 
                     <h3>Academic Degree</h3>
                     <ul class="about-list">
-                        <li><strong>Bachelor of Engineering (B.E.) in Mechanical Engineering</strong><br>Institute of Engineering and Technology<br>, Devi Ahilya Vishwavidyalaya Indore, MP (IET DAVV)<br><strong>Session :</strong> 2022-26 [ 4<sup>th</sup> Year Student ( Current ) ]</li>
+                        <li><strong>Bachelor of Engineering (B.E.) in Mechanical Engineering</strong><br>Institute of Engineering and Technology<br>, Devi Ahilya Vishwavidyalaya Indore, MP (IET DAVV)<br><strong>Batch :</strong> 2027 [ 4<sup>th</sup> Year Student ( Current ) ]<br><strong>Degree expected:</strong> March 2027</li>
                     </ul>
                 </div>
                 <div class="about-image">
@@ -1812,14 +1838,14 @@
             <h2 class="section-title">EDUCATION</h2>
             <div class="timeline">
                 <div class="timeline-item">
-                    <div class="timeline-year">2022 — PRESENT</div>
+                    <div class="timeline-year">2022 — BATCH 2027</div>
                     <div class="timeline-title">B.E in Mechanical Engineering</div>
-                    <div class="timeline-desc">IET DAVV, Indore, MP - Institute of Engineering and Technology</div>
+                    <div class="timeline-desc">IET DAVV, Indore, MP - Institute of Engineering and Technology, Devi Ahilya Vishwavidyalaya<br>Degree expected March 2027</div>
                 </div>
                 <div class="timeline-item">
-                    <div class="timeline-year">Aug 2023</div>
-                    <div class="timeline-title">Safety Helmet Design Hackathon</div>
-                    <div class="timeline-desc">BIS Club, IET-DAVV - Product Innovation</div>
+                    <div class="timeline-year">Nov – Dec 2024</div>
+                    <div class="timeline-title">BIS On-Campus Hackathon: Optimized Safety Helmet Design</div>
+                    <div class="timeline-desc">BIS Club, IET-DAVV - Conceptual helmet per IS 4151 with IoT-based traffic signal detection (60–80 teams)</div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-year">Nov 2022</div>
@@ -1829,12 +1855,12 @@
                 <div class="timeline-item">
                     <div class="timeline-year">2021</div>
                     <div class="timeline-title">Higher Secondary School (Class XII)</div>
-                    <div class="timeline-desc">Score: 83% - PCM-IP [Science-Maths, Information Practices] Stream -(CBSE BOARD)</div>
+                    <div class="timeline-desc">Prestige Public School, Indore - Score: 83% - PCM + IP [Science-Maths, Informatics Practices] Stream -(CBSE BOARD)</div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-year">2019</div>
                     <div class="timeline-title">High School (Class X)</div>
-                    <div class="timeline-desc">Score: 73% -(CBSE BOARD)</div>
+                    <div class="timeline-desc">Prestige Public School, Indore - Score: 73.2% (Standard Math) -(CBSE BOARD)</div>
                 </div>
             </div>
         </section>
@@ -1872,13 +1898,41 @@
             </div>
         </div>
 
-        <section class="section" id="gallery">
-            <h2 class="section-title">GALLERY</h2>
-            <div class="gallery-grid">
-                <div class="gallery-item" onclick="openLightbox(this)">
-                    <img src="https://raw.githubusercontent.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/main/IMAGES/WEBP-IMAGES/FINAAL_YEAR_PROJECT.webp" alt="Assembly Project Visual">
-                    <div class="gallery-caption">Assembly Line Study Setup</div>
+        <section class="section" id="experience">
+            <h2 class="section-title">EXPERIENCE</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">OCT 2026 — PRESENT</div>
+                    <div class="timeline-title">MyGov Campus Ambassador</div>
+                    <div class="timeline-desc">MyGov India - Promote citizen engagement campaigns and national youth contests across campus.</div>
                 </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 60px;">CERTIFICATES</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">Nov 2026</div>
+                    <div class="timeline-title">RevOps Foundations Bootcamp</div>
+                    <div class="timeline-desc">HubSpot Academy - <a href="https://app-na2.hubspot.com/academy/achievements/dwxvyf7f/en/1/anurag-dashore/certificate-of-completion" target="_blank" rel="noopener">View certificate</a></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">Aug 2026</div>
+                    <div class="timeline-title">AEO Fundamentals</div>
+                    <div class="timeline-desc">HubSpot Academy - <a href="https://app-na2.hubspot.com/academy/achievements/ny32ft27/en/1/anurag-dashore/aeo-fundamentals" target="_blank" rel="noopener">View certificate</a></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">Jul 2026</div>
+                    <div class="timeline-title">Data Visualization: Empowering Business with Effective Insights</div>
+                    <div class="timeline-desc">Forage · Tata - <a href="https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/MyXvBcppsW2FkNYCX_ifobHAoMjQs9s6bKS_6a31364415e35f43069dfc4f_1782953251218_completion_certificate.pdf" target="_blank" rel="noopener">View certificate</a></div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">Nov 2022</div>
+                    <div class="timeline-title">AI Workshop</div>
+                    <div class="timeline-desc">Fluxus, IIT Indore - <a href="https://github.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/blob/main/Documents/AI-WORKSHOP_IIT_FLUXUS.png" target="_blank" rel="noopener">View certificate</a></div>
+                </div>
+            </div>
+
+            <div class="gallery-grid">
                 <div class="gallery-item" onclick="openLightbox(this)">
                     <img src="https://raw.githubusercontent.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/main/Documents/CERTIFICATES/IIT_INDORE-FLUXUS/AI-WORKSHOP_IIT_FLUXUS.webp" alt="IIT-Indore Artificial Intelligence Workshop">
                     <div class="gallery-caption">IIT-Indore Artificial Intelligence Workshop Certificate</div>
@@ -1953,7 +2007,7 @@
                         <span class="tile-subtext">Download CV</span>
                     </a>
 
-                    <a href="https://www.youtube.com/@Anurag_Dashore" target="_blank" class="link-tile" data-platform="YouTube">
+                    <a href="https://www.youtube.com/@AD1024Y" target="_blank" class="link-tile" data-platform="YouTube">
                         <div class="tile-logo">
                             <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>YouTube</title><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                         </div>
