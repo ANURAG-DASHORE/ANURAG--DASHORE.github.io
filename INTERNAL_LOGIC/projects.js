@@ -12,6 +12,22 @@ const PROJECTS_DATA = [
     ]
   },
   {
+    "project_name": "Quoid - RFQ to Paid Invoice",
+    "project_type": "Hackathon",
+    "img_link": "IMAGES/WEBP-IMAGES/Quoid.webp",
+    "source_link": "https://github.com/ANURAG-DASHORE/Quoid",
+    "description": "<p><strong>Quoid</strong> is an AI agent for small manufacturing shops, built as a <strong>team project</strong> for the PayPal AI Hackathon 2026. A customer's request for quote (text, PDF, or photo) goes in, and a priced quote, a quotation document, and PayPal invoices come out.</p><p><strong>Core capabilities:</strong></p><ul><li>Gemini reads the RFQ into structured parts (item, material, process, quantity, size, tolerance) and flags anything unclear instead of guessing</li><li>A deterministic pricing engine sets every line price from material, machine time, setup, and margin, so each number is explainable</li><li>Editable AG Grid quote that reprices instantly, plus a live quotation document that can be printed or saved as PDF</li><li>One-click deposit and balance invoices through the PayPal Invoicing API (sandbox), with payment status tracked through PayPal webhooks</li></ul><p><a href=\"https://quoid.onrender.com\" target=\"_blank\" rel=\"noopener\">Live demo</a> · <a href=\"https://devpost.com/software/qoid\" target=\"_blank\" rel=\"noopener\">Devpost</a> · <a href=\"https://youtu.be/K407pPBRwY0\" target=\"_blank\" rel=\"noopener\">Demo video</a></p>",
+    "tags_list": [
+      "Team Project",
+      "Node.js",
+      "Express",
+      "Gemini API",
+      "PayPal Invoicing API",
+      "AG Grid",
+      "PostgreSQL"
+    ]
+  },
+  {
     "project_name": "BIS Club Hackathon: Optimized Safety Helmet Design",
     "project_type": "Hackathon",
     "img_link": "https://raw.githubusercontent.com/ANURAG-DASHORE/ANURAG-DASHORE.github.io/main/IMAGES/WEBP-IMAGES/BIS-2.webp",
